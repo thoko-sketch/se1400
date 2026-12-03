@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="mystyles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+        <script src="myscript.js" defer></script>
+        <title>Hint is Test</title>
+    </head>
+    <body class="grid-container">
+        <a href="#about" class="skip-link">Skip to main content</a>
+        <header>
+            <img src="images/Website Title Transparent.png" alt="Levelpack is Hint" width=460>
+        </header>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="levelpacks.html">Levelpacks</a></li>
+            </ul>
+        </nav>
+        <main id="about">
+            <h2>So what's this all about?</h2>
+            <p>Puzzle games, while fun, can be intimidating. Baba is You can be <em>very</em> intimidating. I know from personal experience that the only thing that helped me through some of the puzzles was knowing that I could always fallback on walkthroughs or other resources when I got stuck. One such resource was keyofw's <a href=https://www.keyofw.com/baba-is-hint><em>Baba is Hint: a Spoiler-Free Guide</em></a>, which, rather than being a traditional walkthrough, instead gave hints that guided you towards the solution. This allowed people to get the satisfying "aha!" moment of figuring out a solution themselves rather than just being handed the answer, and it allowed me to enjoy the game much more.</p>
+            <div class="center-img"><img src="images/bih_screenshot.png" alt="A screencap from Baba is Hint, showing level 2 of the overworld. The highlighted hint reads 'Has anything really changed between level 01 and this?'"></div>
+            <p>you're lucky, and maybe you can get some help from the Baba is You discord, but most of the time, you're on you're own. That is what this guide aims to rectify. It serves as a similar resource to scratch off some of the intimidation factor.</p>
+            <h2>How to read this guide:</h2>
+            <p>Like in <em>Baba is Hint,</em> <strong>Bold text</strong> refers to individual rules (e.g <strong>Baba is You</strong>), "quotes" refers to the <em>text</em> version of an object, <em>italics</em> refers to all instances of an object in the level, and standard text refers to a nonspecific instance. Guides will be divided into individual worlds in a levelpack, but while each individual world in general will try to remain spoiler free, worlds often rely on knowledges of previous worlds, so later worlds can spoil earlier ones.</p>
+            <p>In general, levels will be presented like this: </p>
+            <hr>
+            <section class="level">
+                <h2>World 00: Level Name</h2>
+                <img src="images/biy_00_00.png" alt="The first level of Baba is You">
+                <h3>Difficulty: </h3>
+                <p>Any background details about the level go here. Sometimes that's introducing new material (nouns, properties, etc.), other times it's just personal commentary. The difficulty rating goes from one to five stars and is based on my subjective opinion. Hints are hidden behind spoiler text that you hover over to reveal like so:</p>
+                <h3>Hints:</h3>
+                <p><b>Gentle Nudge: </b><span class="spoiler">This is a spoiler</span></p>
+                <h3>Solution:</h3>
+                <div class="solution-accordion" id="solution-tutorial" aria-expanded="false"><p>If you really need a solution, you can find it right here. Click the button to reveal, and click again to hide it.</p></div>
+                <button class="solution-reveal" data-level="solution-tutorial"></button>
+                <hr>
+            </section>
+            <p>Happy puzzling! You can start by checking out the available levelpacks <a href="#">here</a></p>
+        </main>
+        <footer><p>&copy; <span id="year"></span> Thokozile Hambayi</p></footer>
+    </body>
+</html>
